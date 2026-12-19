@@ -6,19 +6,25 @@ Especially these are used in deductive logic.
 [![Header Check](https://github.com/toposoid/toposoid-deduction-protocol-model/actions/workflows/action.yml/badge.svg)](https://github.com/toposoid/toposoid-deduction-protocol-model/actions/workflows/action.yml)
 
 ## Requirements
-Scala version 3.3.6,   
-Sbt version 1.9.0
+- Scala version 3.3.6   
+- Sbt version 1.9.0
 
 ## Setup
 sbt publishLocal
 
 ## Usage
 ```scala
+//Basic model definitions for Toposoid’s inference processing
 import com.ideal.linked.toposoid.protocol.model.base._
+//Model definitions required for Toposoid's front-end processing
 import com.ideal.linked.toposoid.protocol.model.frontend._
+//Model definitions required for graph database operations in Toposoid
 import com.ideal.linked.toposoid.protocol.model.neo4j._
+//Model definitions required for Toposoid’s predicate-argument structure analysis process
 import com.ideal.linked.toposoid.protocol.model.parser._
+//Model definitions required for MaxSat processing in Toposoid
 import com.ideal.linked.toposoid.protocol.model.sat._
+//Model definitions required for in-memory database processing in Toposoid
 import com.ideal.linked.toposoid.protocol.model.redis._
 ```
 ## Note
